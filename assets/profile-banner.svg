@@ -1,132 +1,156 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">Uddheshya Gupta — ideas at the edge of a black hole</title>
-  <desc id="desc">A code-built portrait glows beside a slowly rotating black hole and accretion disk. The banner represents software, data, systems, and applied AI.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Uddheshya Gupta's GitHub profile dashboard</title>
+  <desc id="desc">A dark terminal-style profile card with a portrait formed from code glyphs, an animated black hole, and accurate study, experience, skills, and project details.</desc>
   <defs>
-    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050711" />
-      <stop offset="55%" stop-color="#101126" />
-      <stop offset="100%" stop-color="#071922" />
-      <animate attributeName="x1" values="0%;38%;0%" dur="24s" repeatCount="indefinite" />
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071019" />
+      <stop offset=".56" stop-color="#0b1820" />
+      <stop offset="1" stop-color="#0d1020" />
+      <animate attributeName="x1" values="0;0.35;0" dur="26s" repeatCount="indefinite" />
     </linearGradient>
-    <linearGradient id="disk" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#59e1d5" stop-opacity="0.1" />
-      <stop offset="24%" stop-color="#a58bff" />
-      <stop offset="53%" stop-color="#fff0cf" />
-      <stop offset="76%" stop-color="#ff9d79" />
-      <stop offset="100%" stop-color="#59e1d5" stop-opacity="0.1" />
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#81f4df" />
+      <stop offset=".52" stop-color="#4ba99d" />
+      <stop offset="1" stop-color="#9b8cff" />
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#64e4d2" />
-      <stop offset="100%" stop-color="#b59cff" />
+    <linearGradient id="disk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#63e5d2" stop-opacity=".1" />
+      <stop offset=".25" stop-color="#9e91ff" />
+      <stop offset=".5" stop-color="#fff1d2" />
+      <stop offset=".74" stop-color="#ffae83" />
+      <stop offset="1" stop-color="#63e5d2" stop-opacity=".1" />
     </linearGradient>
-    <radialGradient id="halo">
-      <stop offset="0%" stop-color="#ae8dff" stop-opacity="0.3" />
-      <stop offset="60%" stop-color="#6b67ff" stop-opacity="0.09" />
-      <stop offset="100%" stop-color="#6b67ff" stop-opacity="0" />
+    <radialGradient id="spaceGlow">
+      <stop offset="0" stop-color="#926dff" stop-opacity=".22" />
+      <stop offset="1" stop-color="#926dff" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="horizon">
-      <stop offset="0%" stop-color="#000106" />
-      <stop offset="75%" stop-color="#02030a" />
-      <stop offset="90%" stop-color="#211936" />
-      <stop offset="100%" stop-color="#050711" />
+      <stop offset="0" stop-color="#000106" />
+      <stop offset=".78" stop-color="#01030a" />
+      <stop offset=".92" stop-color="#201b36" />
+      <stop offset="1" stop-color="#080b13" />
     </radialGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#c9d5ff" stroke-opacity="0.045" stroke-width="1" />
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#c5ffef" stroke-opacity=".035" stroke-width="1" />
     </pattern>
-    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="18" />
-    </filter>
-    <filter id="sharpGlow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="3" result="blur" />
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="blur" />
       <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
     </filter>
-    <clipPath id="codeFace">
-      <path d="M674 52c-48 0-80 34-82 83-2 38 9 65 29 85l-2 26-36 14c-14 5-23 17-27 34h232c-5-17-15-29-31-35l-35-13-2-27c22-19 34-47 33-82-1-52-32-85-79-85Z" />
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="22" /></filter>
+    <clipPath id="leftPanel"><rect x="28" y="68" width="550" height="366" rx="18" /></clipPath>
+    <clipPath id="rightPanel"><rect x="600" y="68" width="572" height="366" rx="18" /></clipPath>
+    <clipPath id="portrait">
+      <path d="M178 125c-48 0-77 34-76 83 0 37 11 63 30 82l-2 25-32 10c-21 7-34 23-39 48h241c-5-25-18-41-40-48l-32-10-2-26c19-19 29-45 29-81 0-51-29-83-77-83Z" />
     </clipPath>
   </defs>
 
-  <rect width="1200" height="320" rx="26" fill="url(#background)" />
-  <rect width="1200" height="320" rx="26" fill="url(#grid)" />
-  <ellipse cx="980" cy="160" rx="270" ry="190" fill="url(#halo)" />
+  <rect width="1200" height="500" rx="28" fill="url(#background)" />
+  <rect width="1200" height="500" rx="28" fill="url(#grid)" />
+  <ellipse cx="450" cy="250" rx="310" ry="260" fill="url(#spaceGlow)" />
+  <ellipse cx="1050" cy="240" rx="260" ry="250" fill="url(#spaceGlow)" />
 
-  <g fill="#d9e6ff">
-    <circle cx="516" cy="57" r="1.2" opacity=".65" />
-    <circle cx="556" cy="271" r="1" opacity=".55" />
-    <circle cx="807" cy="42" r="1.1" opacity=".6" />
-    <circle cx="1150" cy="70" r="1.2" opacity=".55" />
-    <circle cx="1133" cy="266" r="1" opacity=".65" />
-    <circle cx="853" cy="277" r="1.1" opacity=".55" />
-    <circle cx="757" cy="78" r=".9" opacity=".5" />
-    <circle cx="523" cy="187" r=".8" opacity=".5" />
+  <g font-family="Consolas,Menlo,monospace">
+    <circle cx="48" cy="37" r="5" fill="#ff777b" />
+    <circle cx="66" cy="37" r="5" fill="#f5c66c" />
+    <circle cx="84" cy="37" r="5" fill="#6de0b1" />
+    <text x="106" y="42" fill="#87e9db" font-size="13">uddheshya@github:~$ profile-scan --live</text>
+    <text x="1052" y="42" fill="#738c91" font-size="10" letter-spacing="1">README.SVG</text>
   </g>
 
-  <!-- A face drawn from code glyphs rather than a stock portrait. -->
-  <g clip-path="url(#codeFace)" font-family="Consolas,monospace" font-size="10" fill="#8de8df" opacity=".72">
-    <rect x="574" y="48" width="218" height="255" fill="#0a1220" />
-    <text x="586" y="78">const curiosity = true;</text>
-    <text x="579" y="91">function build(idea) {</text>
-    <text x="588" y="104">return idea.map(create);</text>
-    <text x="579" y="117">&lt;System reliable={true} /&gt;</text>
-    <text x="584" y="130">async function learn() {</text>
-    <text x="589" y="143">await explore();</text>
-    <text x="582" y="156">const signal = data.filter(...);</text>
-    <text x="584" y="169">if (secure) ship(product);</text>
-    <text x="578" y="182">class Maker extends Human {</text>
-    <text x="587" y="195">connect(people, ideas);</text>
-    <text x="582" y="208">return { craft, care };</text>
-    <text x="578" y="221">while (curious) improve();</text>
-    <text x="585" y="234">const future = build(today);</text>
-    <text x="581" y="247">// software · data · systems</text>
-    <text x="577" y="260">export default keepLearning;</text>
-    <text x="584" y="273">01001011 01100101 01100101 01110000</text>
-    <text x="578" y="286">&lt;/human&gt; &lt;/engineer&gt;</text>
-  </g>
-  <path d="M674 52c-48 0-80 34-82 83-2 38 9 65 29 85l-2 26-36 14c-14 5-23 17-27 34h232c-5-17-15-29-31-35l-35-13-2-27c22-19 34-47 33-82-1-52-32-85-79-85Z" fill="none" stroke="#8be9df" stroke-opacity=".5" stroke-width="1.4" />
-  <path d="M627 139c10-8 21-9 31-3M681 136c10-7 22-6 31 2M658 145l-4 35 12 5M646 201c15 9 31 8 45-1" fill="none" stroke="#d4c6ff" stroke-opacity=".82" stroke-width="2" stroke-linecap="round" />
-  <path d="M625 140h26m29-2h28" stroke="#62e2d4" stroke-width="1.5" stroke-linecap="round" filter="url(#sharpGlow)" />
+  <rect x="28" y="68" width="550" height="366" rx="18" fill="#071219" fill-opacity=".84" stroke="url(#edge)" stroke-opacity=".78" stroke-width="1.4" />
+  <rect x="600" y="68" width="572" height="366" rx="18" fill="#071219" fill-opacity=".84" stroke="url(#edge)" stroke-opacity=".78" stroke-width="1.4" />
 
-  <!-- The event horizon and its slowly turning accretion disk. -->
-  <ellipse cx="1000" cy="160" rx="164" ry="64" fill="none" stroke="url(#disk)" stroke-width="22" opacity=".22" filter="url(#softGlow)" />
-  <g transform="rotate(-13 1000 160)">
-    <ellipse cx="1000" cy="160" rx="160" ry="60" fill="none" stroke="url(#disk)" stroke-width="12" opacity=".82" stroke-dasharray="370 26 82 28" filter="url(#sharpGlow)">
-      <animateTransform attributeName="transform" type="rotate" from="0 1000 160" to="360 1000 160" dur="32s" repeatCount="indefinite" />
-    </ellipse>
-    <ellipse cx="1000" cy="160" rx="142" ry="48" fill="none" stroke="#d3c4ff" stroke-opacity=".25" stroke-width="1.4" stroke-dasharray="4 11">
-      <animateTransform attributeName="transform" type="rotate" from="0 1000 160" to="-360 1000 160" dur="46s" repeatCount="indefinite" />
-    </ellipse>
+  <g font-family="Consolas,Menlo,monospace" font-size="10" letter-spacing="1.5">
+    <text x="50" y="98" fill="#85e8dc">VISUAL.MAP</text>
+    <text x="153" y="98" fill="#658087">// CODE PORTRAIT</text>
+    <text x="622" y="98" fill="#85e8dc">SYSTEM.INFO</text>
+    <text x="728" y="98" fill="#658087">// UDDHESHYA.JSON</text>
   </g>
-  <circle cx="1000" cy="160" r="60" fill="url(#horizon)" stroke="#d1b7ff" stroke-opacity=".58" stroke-width="1.5" filter="url(#sharpGlow)" />
-  <circle cx="1000" cy="160" r="47" fill="#010208" />
-  <circle cx="1000" cy="160" r="68" fill="none" stroke="#ffe6bc" stroke-opacity=".42" stroke-width="1">
-    <animate attributeName="r" values="66;70;66" dur="7s" repeatCount="indefinite" />
-    <animate attributeName="stroke-opacity" values=".18;.54;.18" dur="7s" repeatCount="indefinite" />
-  </circle>
-  <circle r="4" fill="#fff0d1" filter="url(#sharpGlow)">
-    <animateMotion dur="9s" repeatCount="indefinite" path="M839 142 C885 85 1086 89 1158 150 C1116 226 902 230 839 142Z" />
-  </circle>
-  <circle r="2.5" fill="#71e9dc">
-    <animateMotion dur="12s" begin="-4s" repeatCount="indefinite" path="M842 171 C900 235 1102 216 1157 158 C1089 94 891 95 842 171Z" />
-  </circle>
+  <path d="M48 112H558M620 112H1152" stroke="#c4ffef" stroke-opacity=".1" />
 
-  <g font-family="Segoe UI,Arial,sans-serif">
-    <text x="76" y="67" fill="#83eadb" font-size="13" font-weight="700" letter-spacing="3">SOFTWARE · DATA · SYSTEMS · APPLIED AI</text>
-    <text x="72" y="145" fill="#f5f4ff" font-size="60" font-weight="700" letter-spacing="4">UDDHESHYA</text>
-    <rect x="78" y="169" width="58" height="3" rx="1.5" fill="url(#accent)" />
-    <text x="78" y="215" fill="#d5d9ee" font-size="19" font-weight="500" letter-spacing="1.1" opacity="0">
-      IDEAS BECOME SOFTWARE
-      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.03;.27;.31;1" dur="12s" repeatCount="indefinite" />
-    </text>
-    <text x="78" y="215" fill="#d5d9ee" font-size="19" font-weight="500" letter-spacing="1.1" opacity="0">
-      DATA · AUTOMATION · SYSTEMS
-      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.03;.27;.31;1" dur="12s" begin="4s" repeatCount="indefinite" />
-    </text>
-    <text x="78" y="215" fill="#d5d9ee" font-size="19" font-weight="500" letter-spacing="1.1" opacity="0">
-      EXPLORE  /  BUILD  /  LEARN
-      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.03;.27;.31;1" dur="12s" begin="8s" repeatCount="indefinite" />
-    </text>
-    <text x="78" y="272" fill="#98a6c9" font-family="Consolas,monospace" font-size="12" letter-spacing="1">$ build --from-curiosity</text>
-    <circle cx="278" cy="267" r="3" fill="#76e4d6">
-      <animate attributeName="opacity" values="1;.15;1" dur="1.3s" repeatCount="indefinite" />
+  <!-- A stylized portrait assembled from monospace code, not a stock image. -->
+  <g clip-path="url(#leftPanel)">
+    <g clip-path="url(#portrait)" font-family="Consolas,Menlo,monospace" font-size="9" fill="#92e6da" opacity=".74">
+      <rect x="54" y="118" width="230" height="278" fill="#0b1d25" />
+      <text x="56" y="147">const curiosity = true;</text>
+      <text x="55" y="160">function build(idea) {</text>
+      <text x="57" y="173">return idea.map(create);</text>
+      <text x="54" y="186">&lt;System reliable={true} /&gt;</text>
+      <text x="54" y="199">async function learn() {</text>
+      <text x="56" y="212">await explore();</text>
+      <text x="54" y="225">const signal = data.filter(...);</text>
+      <text x="54" y="238">if (secure) ship(product);</text>
+      <text x="54" y="251">class Maker extends Human {</text>
+      <text x="54" y="264">connect(people, ideas);</text>
+      <text x="55" y="277">return { craft, care };</text>
+      <text x="54" y="290">while (curious) improve();</text>
+      <text x="54" y="303">const future = build(today);</text>
+      <text x="54" y="316">// software · data · systems</text>
+      <text x="54" y="329">export default keepLearning;</text>
+      <text x="54" y="342">01001011 01100101 01100101 01110000</text>
+      <text x="54" y="355">&lt;/human&gt; &lt;/engineer&gt;</text>
+      <text x="54" y="368">return curiosity;</text>
+      <text x="54" y="381">// build with purpose</text>
+    </g>
+    <path d="M178 125c-48 0-77 34-76 83 0 37 11 63 30 82l-2 25-32 10c-21 7-34 23-39 48h241c-5-25-18-41-40-48l-32-10-2-26c19-19 29-45 29-81 0-51-29-83-77-83Z" fill="none" stroke="#9af5e6" stroke-opacity=".65" stroke-width="1.2" />
+    <path d="M126 220c9-8 19-9 29-3m37 0c9-7 20-6 29 2m-50 8-4 31 11 5m-23 25c13 8 27 8 40-1" fill="none" stroke="#d9d1ff" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M124 221h31m34-1h32" stroke="#74e8dc" stroke-width="1.2" stroke-linecap="round" filter="url(#glow)" />
+
+    <!-- Black hole and orbiting accretion disk. -->
+    <ellipse cx="448" cy="255" rx="116" ry="55" fill="none" stroke="url(#disk)" stroke-width="20" opacity=".23" filter="url(#softGlow)" />
+    <g transform="rotate(-14 448 255)">
+      <ellipse cx="448" cy="255" rx="111" ry="43" fill="none" stroke="url(#disk)" stroke-width="10" stroke-dasharray="235 18 65 25" opacity=".9" filter="url(#glow)">
+        <animateTransform attributeName="transform" type="rotate" from="0 448 255" to="360 448 255" dur="30s" repeatCount="indefinite" />
+      </ellipse>
+      <ellipse cx="448" cy="255" rx="97" ry="34" fill="none" stroke="#a4fff1" stroke-opacity=".25" stroke-width="1" stroke-dasharray="3 9">
+        <animateTransform attributeName="transform" type="rotate" from="0 448 255" to="-360 448 255" dur="44s" repeatCount="indefinite" />
+      </ellipse>
+    </g>
+    <circle cx="448" cy="255" r="40" fill="url(#horizon)" stroke="#d8c6ff" stroke-opacity=".72" stroke-width="1.3" filter="url(#glow)" />
+    <circle cx="448" cy="255" r="31" fill="#010208" />
+    <circle r="3.4" fill="#fff0ce" filter="url(#glow)">
+      <animateMotion dur="8s" repeatCount="indefinite" path="M337 244 C367 204 514 207 559 253 C521 302 371 307 337 244Z" />
+    </circle>
+    <circle r="2" fill="#7cebe0">
+      <animateMotion dur="11s" begin="-3s" repeatCount="indefinite" path="M338 263 C377 309 523 298 558 254 C512 210 371 211 338 263Z" />
+    </circle>
+    <text x="347" y="338" fill="#718c91" font-family="Consolas,monospace" font-size="8" letter-spacing="1">EVENT HORIZON</text>
+    <text x="63" y="415" fill="#718c91" font-family="Consolas,monospace" font-size="8" letter-spacing="1">PORTRAIT GENERATED FROM CODE GLYPHS</text>
+  </g>
+
+  <!-- Resume-backed profile details; no invented activity metrics. -->
+  <g font-family="Consolas,Menlo,monospace">
+    <g fill="#76d8cc" font-size="10" letter-spacing="1">
+      <text x="625" y="144">NAME</text>
+      <text x="625" y="180">DEGREE</text>
+      <text x="625" y="216">FOCUS</text>
+      <text x="625" y="252">EXPERIENCE</text>
+      <text x="625" y="288">LANGUAGES</text>
+      <text x="625" y="324">STACK</text>
+      <text x="625" y="360">AI / DATA</text>
+      <text x="625" y="396">PROJECTS</text>
+    </g>
+    <g fill="#e1ecea" font-size="12">
+      <text x="755" y="144">Uddheshya Gupta</text>
+      <text x="755" y="180">M.Tech CSE · NSUT · 2027</text>
+      <text x="755" y="216">Software · Data · Systems</text>
+      <text x="755" y="252">Salesforce · CETPA Infotech</text>
+      <text x="755" y="288">C/C++ · Java · Python · SQL · TypeScript</text>
+      <text x="755" y="324">React · Node.js · MongoDB · Redis · AWS</text>
+      <text x="755" y="360">NLP · ML · RAG · BI dashboards</text>
+      <text x="755" y="396">MentorDesk · URL Sentinel · Lyftr · TunnelShare</text>
+    </g>
+    <g stroke="#d3f8ef" stroke-opacity=".09">
+      <path d="M622 157H1150M622 193H1150M622 229H1150M622 265H1150M622 301H1150M622 337H1150M622 373H1150M622 409H1150" />
+    </g>
+    <text x="622" y="425" fill="#75928f" font-size="9">STATUS <tspan fill="#7de4c6">BUILDING · LEARNING · SHIPPING</tspan></text>
+    <circle cx="1139" cy="422" r="3" fill="#75e7c6">
+      <animate attributeName="opacity" values="1;.2;1" dur="1.4s" repeatCount="indefinite" />
     </circle>
   </g>
+
+  <path d="M28 454H1172" stroke="#9deee2" stroke-opacity=".18" />
+  <text x="42" y="480" fill="#91a9aa" font-family="Consolas,Menlo,monospace" font-size="11" letter-spacing="1.4">BUILDING USEFUL SOFTWARE · EXPLORING THE EVENT HORIZON</text>
+  <text x="1038" y="480" fill="#6fcdbf" font-family="Consolas,Menlo,monospace" font-size="10">[ READY ]</text>
 </svg>
