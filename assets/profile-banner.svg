@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Uddheshya — full-stack developer and applied AI builder</title>
+  <desc id="desc">A dark gradient banner with softly moving light, orbiting accents, and rotating engineering interests.</desc>
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020" />
+      <stop offset="52%" stop-color="#151a36" />
+      <stop offset="100%" stop-color="#102b36" />
+      <animate attributeName="x1" values="0%;45%;0%" dur="18s" repeatCount="indefinite" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#83f0d0" />
+      <stop offset="100%" stop-color="#9c8cff" />
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#8977ff" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#8977ff" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#d9e3ff" stroke-opacity="0.055" stroke-width="1" />
+    </pattern>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="22" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="28" fill="url(#background)" />
+  <rect width="1200" height="320" rx="28" fill="url(#grid)" />
+
+  <ellipse cx="840" cy="102" rx="190" ry="115" fill="url(#glow)" filter="url(#blur)">
+    <animate attributeName="cx" values="810;930;810" dur="13s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="102;190;102" dur="13s" repeatCount="indefinite" />
+  </ellipse>
+  <ellipse cx="1080" cy="245" rx="150" ry="92" fill="#48ddc3" opacity="0.13" filter="url(#blur)">
+    <animate attributeName="cx" values="1080;970;1080" dur="16s" repeatCount="indefinite" />
+  </ellipse>
+
+  <g fill="none" stroke="#b8c6ff" stroke-opacity="0.26">
+    <ellipse cx="1005" cy="164" rx="146" ry="54" transform="rotate(-24 1005 164)" />
+    <ellipse cx="1005" cy="164" rx="146" ry="54" transform="rotate(24 1005 164)" />
+    <circle cx="1005" cy="164" r="34" fill="#101a31" stroke="#83f0d0" stroke-opacity="0.6" />
+  </g>
+  <circle r="5" fill="#83f0d0">
+    <animateMotion dur="8s" repeatCount="indefinite" path="M 872 107 C 1000 45 1145 107 1140 164 C 1136 226 1004 281 872 221 C 811 192 812 137 872 107 Z" />
+  </circle>
+  <circle r="3.5" fill="#b9a9ff">
+    <animateMotion dur="11s" begin="-4s" repeatCount="indefinite" path="M 878 222 C 815 177 855 103 1006 82 C 1134 64 1184 155 1124 211 C 1077 255 935 265 878 222 Z" />
+  </circle>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="82" y="68" fill="#83f0d0" font-size="14" font-weight="700" letter-spacing="3">FULL-STACK ENGINEERING · APPLIED AI</text>
+    <text x="78" y="143" fill="#f4f6ff" font-size="62" font-weight="700" letter-spacing="5">UDDHESHYA</text>
+    <rect x="84" y="167" width="54" height="3" rx="1.5" fill="url(#accent)" />
+
+    <text x="84" y="213" fill="#d8def5" font-size="20" font-weight="500" letter-spacing="1.2" opacity="0">
+      BUILDING FULL-STACK PRODUCTS
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.24;0.28;1" dur="9s" repeatCount="indefinite" />
+    </text>
+    <text x="84" y="213" fill="#d8def5" font-size="20" font-weight="500" letter-spacing="1.2" opacity="0">
+      NEXT.JS · TYPESCRIPT · NODE.JS
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.24;0.28;1" dur="9s" begin="3s" repeatCount="indefinite" />
+    </text>
+    <text x="84" y="213" fill="#d8def5" font-size="20" font-weight="500" letter-spacing="1.2" opacity="0">
+      GROUNDED AI · RAG · TOOL USE
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.24;0.28;1" dur="9s" begin="6s" repeatCount="indefinite" />
+    </text>
+
+    <text x="84" y="270" fill="#a8b3d3" font-size="13" font-weight="600" letter-spacing="2">BUILD  /  TEST  /  SHIP</text>
+  </g>
+</svg>

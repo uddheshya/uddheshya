@@ -1,10 +1,9 @@
 <div align="center">
 
-# Hey, I'm Uddheshya 👋
+<img src="https://raw.githubusercontent.com/uddheshya/uddheshya/main/assets/profile-banner.svg" alt="Uddheshya — full-stack engineering and applied AI" width="100%" />
 
-### Full-stack developer · TypeScript · Applied AI
-
-I build useful web products and AI features that stay grounded in their sources.
+<p><strong>Full-stack developer · TypeScript · Applied AI</strong></p>
+<p>I build useful web products and AI features that stay grounded in their sources.</p>
 
 [Explore MentorDesk](https://github.com/uddheshya/mentordesk-ai) · [Browse my repositories](https://github.com/uddheshya?tab=repositories)
 
