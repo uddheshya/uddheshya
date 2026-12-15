@@ -31,6 +31,7 @@ Used Python and SQL for data processing and dashboards, integrated API data, and
 | --- | --- |
 | [MentorDesk AI](https://github.com/uddheshya/mentordesk-ai) | Source-cited RAG, async indexing, and mentor follow-ups for legal-learning content |
 | [Lyftr AI](https://github.com/uddheshya/lyftr-ai) | Full-stack chat prototype with model-key failover, Redis caching, and Docker CI |
+| [TunnelShare](https://github.com/uddheshya/tunnelshare) | AI-assisted desktop reimplementation with passphrase-protected codes and Cloudflare Access TCP |
 | [URL Sentinel](https://github.com/uddheshya/url-sentinel-dashboard) | [Live demo](https://uddheshya.github.io/url-sentinel-dashboard/) · Malicious URL evaluation, calibration, and dataset transfer |
 | [Collections Recovery Forensics](https://github.com/uddheshya/collections-recovery-forensics) | Recovery analysis, data-quality checks, and attribution |
 | [SmartDialer](https://github.com/uddheshya/smartdialer) | Safety-first predictive dialing with independent call controls and idempotent events |
