@@ -1,32 +1,50 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/uddheshya/uddheshya/main/assets/profile-banner.svg" alt="Uddheshya — full-stack engineering and applied AI" width="100%" />
+<img src="https://raw.githubusercontent.com/uddheshya/uddheshya/main/assets/profile-banner.svg" alt="Uddheshya Gupta - software, data, systems, and applied AI" width="100%" />
 
-<p><strong>Full-stack developer · TypeScript · Applied AI</strong></p>
-<p>I build useful web products and AI features that stay grounded in their sources.</p>
+<p><strong>M.Tech CSE @ NSUT · Software · Data · Systems</strong></p>
+<p>I build across enterprise applications, data workflows, secure systems, and practical AI.</p>
 
-[Explore MentorDesk](https://github.com/uddheshya/mentordesk-ai) · [Browse my repositories](https://github.com/uddheshya?tab=repositories)
+[Portfolio](https://github.com/uddheshya/Uddheshya-gupta-portfolio-) · [All repositories](https://github.com/uddheshya?tab=repositories)
 
 </div>
 
 ---
 
-## About me
+## About
 
-- I enjoy building features end to end, from a clear frontend flow to a reliable API.
-- I'm interested in practical AI: retrieval, structured outputs, citations, and safe tool use.
-- Currently focused on full-stack engineering with TypeScript, Node.js, and React.
+- M.Tech in Computer Science and Engineering at Netaji Subhas University of Technology (NSUT), 2027.
+- Experience spans Salesforce application development and Python/SQL data and BI workflows.
+- Interested in secure networking, useful software products, machine learning, and reliable data systems.
 
-## Featured projects
+## Experience
 
-| Project | What it demonstrates | Stack |
-| --- | --- | --- |
-| [MentorDesk AI](https://github.com/uddheshya/mentordesk-ai) | Cited RAG for legal-learning materials, async document indexing, and mentor follow-ups | Next.js · TypeScript · Fastify · MongoDB · Redis · BullMQ |
-| [SmartDialer](https://github.com/uddheshya/smartdialer) | A safety-focused predictive-dialing prototype with idempotent event handling | Python |
+**Salesforce Developer Intern - Salesforce** · May-Jun 2024<br>
+Built enterprise features with Apex, Visualforce, and Lightning Web Components; automated workflows and integrated REST APIs.
 
-## Tools I work with
+**Data Science & BI Trainee - CETPA Infotech** · Jul 2025-Jun 2026<br>
+Used Python and SQL for data processing and dashboards, integrated API data, and ran scripts and pipelines in Linux.
 
-`TypeScript` `JavaScript` `React` `Next.js` `Node.js` `Fastify` `MongoDB` `Redis` `BullMQ` `Docker` `Python`
+## Selected public projects
+
+| Project | Focus |
+| --- | --- |
+| [MentorDesk AI](https://github.com/uddheshya/mentordesk-ai) | Source-cited RAG, async indexing, and mentor follow-ups for legal-learning content |
+| [URL Sentinel](https://github.com/uddheshya/url-sentinel-dashboard) | Malicious URL detection evaluation, calibration, and dataset transfer |
+| [Collections Recovery Forensics](https://github.com/uddheshya/collections-recovery-forensics) | Recovery analysis, data-quality checks, and attribution |
+| [Lyftr AI](https://github.com/uddheshya/lyftr-ai) | Chatbot with model failover and caching |
+
+## Technical toolkit
+
+- **Languages:** C, C++, Java, Python, SQL
+- **Application development:** Apex, Visualforce, Lightning Web Components, Node.js, TypeScript, React, Next.js, REST APIs
+- **Data and systems:** Linux, TCP/IP, TLS, MySQL, SQLite, MongoDB, Redis
+- **AI and analytics:** NLP, machine learning, retrieval/RAG, BI dashboards
+
+## Certifications
+
+- NPTEL Cloud Computing
+- Cisco Networking: Exploring the Network, Routing and Switching, Dynamic Routing
 
 ## Contribution trail
 
@@ -38,4 +56,4 @@
 
 ---
 
-*Open to full-stack engineering internships.*
+*Always learning, building, and sharing.*
