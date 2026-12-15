@@ -1,6 +1,28 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/uddheshya/uddheshya/main/assets/profile-banner.svg" alt="Animated terminal-style GitHub profile dashboard with a code-glyph portrait, black hole, and resume-backed profile details" width="100%" />
+<table>
+  <tr>
+    <td width="46%" align="center" valign="middle">
+      <h3><code>VISUAL.MAP</code></h3>
+      <img src="https://github.com/uddheshya.png?size=420" alt="Uddheshya Gupta's GitHub profile photo" width="160" />
+      <img src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/h/hires.jpg?fit=clip&amp;h=420&amp;w=420" alt="M87 black hole image from the Event Horizon Telescope" width="180" />
+      <p><sub>PROFILE PHOTO · M87* · <a href="https://science.nasa.gov/resource/first-image-of-a-black-hole/">EHT image source</a></sub></p>
+    </td>
+    <td width="54%" valign="top">
+      <h3><code>SYSTEM.INFO</code> // UDDHESHYA</h3>
+      <p>
+        <code>NAME</code> · Uddheshya Gupta<br />
+        <code>DEGREE</code> · M.Tech CSE @ NSUT · 2027<br />
+        <code>FOCUS</code> · Software / Data / Systems / Applied AI<br />
+        <code>EXPERIENCE</code> · Salesforce / CETPA Infotech<br />
+        <code>LANGUAGES</code> · C / C++ / Java / Python / SQL / TypeScript<br />
+        <code>STACK</code> · React / Node.js / MongoDB / Redis / AWS<br />
+        <code>AI + DATA</code> · NLP / ML / RAG / BI<br />
+        <code>PROJECTS</code> · MentorDesk / URL Sentinel / Lyftr / TunnelShare
+      </p>
+    </td>
+  </tr>
+</table>
 
 <p><strong>M.Tech CSE @ NSUT · Software · Data · Systems</strong></p>
 <p>I build across enterprise applications, data workflows, secure systems, and practical AI.</p>
