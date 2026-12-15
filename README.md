@@ -5,7 +5,7 @@
 <p><strong>M.Tech CSE @ NSUT · Software · Data · Systems</strong></p>
 <p>I build across enterprise applications, data workflows, secure systems, and practical AI.</p>
 
-[Portfolio](https://github.com/uddheshya/Uddheshya-gupta-portfolio-) · [All repositories](https://github.com/uddheshya?tab=repositories)
+[Portfolio source](https://github.com/uddheshya/uddheshya-gupta-portfolio-resume) · [LinkedIn](https://www.linkedin.com/in/uddheshya-gupta-7b0475266) · [All repositories](https://github.com/uddheshya?tab=repositories)
 
 </div>
 
@@ -32,7 +32,7 @@ Used Python and SQL for data processing and dashboards, integrated API data, and
 | [MentorDesk AI](https://github.com/uddheshya/mentordesk-ai) | Source-cited RAG, async indexing, and mentor follow-ups for legal-learning content |
 | [URL Sentinel](https://github.com/uddheshya/url-sentinel-dashboard) | Malicious URL detection evaluation, calibration, and dataset transfer |
 | [Collections Recovery Forensics](https://github.com/uddheshya/collections-recovery-forensics) | Recovery analysis, data-quality checks, and attribution |
-| [Lyftr AI](https://github.com/uddheshya/lyftr-ai) | Chatbot with model failover and caching |
+| [SmartDialer](https://github.com/uddheshya/smartdialer) | Safety-first predictive dialing with independent call controls and idempotent events |
 
 ## Technical toolkit
 
