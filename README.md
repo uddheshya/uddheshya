@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/uddheshya/uddheshya/main/assets/profile-banner.svg" alt="Uddheshya Gupta - software, data, systems, and applied AI" width="100%" />
+<img src="https://raw.githubusercontent.com/uddheshya/uddheshya/main/assets/profile-banner.svg" alt="Code-built portrait beside an animated black hole, representing software, data, systems, and applied AI" width="100%" />
 
 <p><strong>M.Tech CSE @ NSUT · Software · Data · Systems</strong></p>
 <p>I build across enterprise applications, data workflows, secure systems, and practical AI.</p>
