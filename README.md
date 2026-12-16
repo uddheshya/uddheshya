@@ -1,12 +1,14 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="Uddheshya Gupta: M.Tech CSE @ NSUT · Software · Data · Systems · Applied AI. A cinematic black hole with an animated accretion disk generated from 35 real GitHub contributions." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="Uddheshya Gupta: M.Tech CSE @ NSUT · Software · Data · Systems · Applied AI. A cinematic black hole with an animated accretion disk generated from 37 real GitHub contributions." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
 <p align="center"><b>Uddheshya Gupta</b> · M.Tech CSE @ NSUT · Software · Data · Systems · Applied AI</p>
 <p align="center"><a href="https://www.linkedin.com/in/uddheshya-gupta-7b0475266">LinkedIn</a> · <a href="https://uddheshya.github.io/url-sentinel-dashboard/">URL Sentinel demo</a> · <a href="https://github.com/uddheshya?tab=repositories">All repositories</a></p>
+
+<p align="center"><img src="./assets/terminal-profile.png" alt="Terminal-style profile dashboard with Uddheshya's real GitHub avatar, an ASCII portrait generated from that photo, and resume details." width="100%"></p>
 
 > **Mission brief.** I build across software products, data workflows, secure systems, and applied AI, with a focus on useful tools and reliable engineering.
 >
@@ -17,7 +19,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry: 1 year on GitHub, 35 contributions in the last 12 months, 5 active days, longest streak 2 days, 1 star, 0 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry: 1 year on GitHub, 37 contributions in the last 12 months, 5 active days, longest streak 2 days, 1 star, 0 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
@@ -62,7 +64,14 @@
 - **Data and systems:** MongoDB, Redis, MySQL, SQLite, Linux, TCP/IP, TLS
 - **AI and analytics:** NLP, machine learning, retrieval/RAG, BI dashboards
 
-#### Contribution trail
+#### Contribution flight path
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-flight-dark.svg">
+  <img alt="Animated jet crossing my GitHub contribution heatmap. The 12-month graph shows 37 contributions and highlights active days." src="./assets/contribution-flight-light.svg" width="100%">
+</picture>
+
+#### Snake animation
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uddheshya/uddheshya/output/github-snake-dark.svg" />
