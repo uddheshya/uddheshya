@@ -66,39 +66,19 @@
 
 #### Engineering toolkit
 
-<p align="center"><b>Languages</b><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,cpp&amp;perline=5&amp;theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,cpp&amp;perline=5&amp;theme=light">
-  <img alt="TypeScript, JavaScript, Python, Java, and C++" src="https://skillicons.dev/icons?i=ts,js,py,java,cpp&amp;perline=5&amp;theme=dark">
-</picture>
-</p>
+<p align="center"><img src="./assets/engineering-stack.gif" alt="Animated engineering stack carousel: languages, frontend, backend and data, cloud tools, AI patterns, enterprise technologies, and networking" width="100%"></p>
 
-<p align="center"><b>Frontend</b><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&amp;perline=5&amp;theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&amp;perline=5&amp;theme=light">
-  <img alt="React, Next.js, HTML, CSS, and Tailwind CSS" src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&amp;perline=5&amp;theme=dark">
-</picture>
-</p>
+<details>
+<summary><sub>Full skills and platform inventory</sub></summary>
 
-<p align="center"><b>Backend and data</b><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,mysql&amp;perline=5&amp;theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,mysql&amp;perline=5&amp;theme=light">
-  <img alt="Node.js, Express, MongoDB, Redis, and MySQL" src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,mysql&amp;perline=5&amp;theme=dark">
-</picture>
-</p>
+- **Languages:** TypeScript, JavaScript, Python, Java, C, C++, SQL.
+- **Frontend:** React, Next.js, HTML, CSS, Tailwind CSS.
+- **Backend and APIs:** Node.js, Fastify, REST APIs, Flask, Apex, Visualforce, Lightning Web Components.
+- **Data and AI:** MongoDB, Redis, BullMQ, MySQL, SQLite, RAG, OpenAI API, structured outputs, function calling, NLP/ML, BI dashboards.
+- **Platforms and systems:** Docker, Git/GitHub, GitHub Actions, Linux, Electron, Cloudflare Access, TCP/IP, TLS, AWS ECS deployment planning.
+- **Core CS:** Object-oriented programming, data structures and algorithms, DBMS, operating systems, process management.
 
-<p align="center"><b>Cloud and engineering tools</b><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,aws,git,githubactions,linux,electron&amp;perline=6&amp;theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,aws,git,githubactions,linux,electron&amp;perline=6&amp;theme=light">
-  <img alt="Docker, AWS, Git, GitHub Actions, Linux, and Electron" src="https://skillicons.dev/icons?i=docker,aws,git,githubactions,linux,electron&amp;perline=6&amp;theme=dark">
-</picture>
-</p>
-
-<p align="center"><sub>AI and backend patterns: RAG with source citations · Structured LLM outputs · Function calling · Fastify REST APIs · Redis caching and BullMQ jobs · Docker Compose · AWS ECS deployment planning</sub></p>
+</details>
 
 #### Contribution flight path
 
