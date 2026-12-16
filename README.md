@@ -1,76 +1,68 @@
-<div align="center">
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
+  <img alt="Uddheshya Gupta: M.Tech CSE @ NSUT · Software · Data · Systems · Applied AI. A cinematic black hole with an animated accretion disk generated from 35 real GitHub contributions." src="./assets/singularity-hero-light.svg" width="100%">
+</picture>
+</p>
 
-<table>
-  <tr>
-    <td width="46%" align="center" valign="middle">
-      <h3><code>VISUAL.MAP</code></h3>
-      <img src="https://github.com/uddheshya.png?size=420" alt="Uddheshya Gupta's GitHub profile photo" width="160" />
-      <img src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/h/hires.jpg?fit=clip&amp;h=420&amp;w=420" alt="M87 black hole image from the Event Horizon Telescope" width="180" />
-      <p><sub>PROFILE PHOTO · M87* · <a href="https://science.nasa.gov/resource/first-image-of-a-black-hole/">EHT image source</a></sub></p>
-    </td>
-    <td width="54%" valign="top">
-      <h3><code>SYSTEM.INFO</code> // UDDHESHYA</h3>
-      <p>
-        <code>NAME</code> · Uddheshya Gupta<br />
-        <code>DEGREE</code> · M.Tech CSE @ NSUT · 2027<br />
-        <code>FOCUS</code> · Software / Data / Systems / Applied AI<br />
-        <code>EXPERIENCE</code> · Salesforce / CETPA Infotech<br />
-        <code>LANGUAGES</code> · C / C++ / Java / Python / SQL / TypeScript<br />
-        <code>STACK</code> · React / Node.js / MongoDB / Redis / AWS<br />
-        <code>AI + DATA</code> · NLP / ML / RAG / BI<br />
-        <code>PROJECTS</code> · MentorDesk / URL Sentinel / Lyftr / TunnelShare
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center"><b>Uddheshya Gupta</b> · M.Tech CSE @ NSUT · Software · Data · Systems · Applied AI</p>
+<p align="center"><a href="https://www.linkedin.com/in/uddheshya-gupta-7b0475266">LinkedIn</a> · <a href="https://uddheshya.github.io/url-sentinel-dashboard/">URL Sentinel demo</a> · <a href="https://github.com/uddheshya?tab=repositories">All repositories</a></p>
 
-<p><strong>M.Tech CSE @ NSUT · Software · Data · Systems</strong></p>
-<p>I build across enterprise applications, data workflows, secure systems, and practical AI.</p>
+> **Mission brief.** I build across software products, data workflows, secure systems, and applied AI, with a focus on useful tools and reliable engineering.
+>
+> **Current objective.** Exploring practical backend, cloud, and LLM patterns through shipped projects.
 
-[Live demo: URL Sentinel](https://uddheshya.github.io/url-sentinel-dashboard/) · [LinkedIn](https://www.linkedin.com/in/uddheshya-gupta-7b0475266) · [All repositories](https://github.com/uddheshya?tab=repositories)
+#### Telemetry
 
-</div>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
+  <img alt="Mission telemetry: 1 year on GitHub, 35 contributions in the last 12 months, 5 active days, longest streak 2 days, 1 star, 0 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+</picture>
+</p>
 
----
+<details>
+<summary><sub>Reading the instruments</sub></summary>
 
-## About
+- **Accretion disk:** activity from the last year shapes the animated disk; busier contribution days glow brighter.
+- **Orbit:** monthly contributions form the plotted trajectory, with the busiest month marked.
+- **Spectral composition:** language share is calculated from bytes across public repositories.
+- **Light theme:** the art switches to a photographic-negative palette. Animation respects reduced-motion preferences.
 
-- M.Tech in Computer Science and Engineering at Netaji Subhas University of Technology (NSUT), 2027.
-- Experience spans Salesforce application development and Python/SQL data and BI workflows.
-- Interested in secure networking, useful software products, machine learning, and reliable data systems.
+<sub>Animated black-hole artwork generated from the open-source [Singularity template](https://github.com/Dr-At0mic/README-Templates) and my public GitHub activity.</sub>
 
-## Experience
+</details>
 
-**Salesforce Developer Intern - Salesforce** · May-Jun 2024<br>
-Built enterprise features with Apex, Visualforce, and Lightning Web Components; automated workflows and integrated REST APIs.
+#### Flight log
 
-**Data Science & BI Trainee - CETPA Infotech** · Jul 2025-Jun 2026<br>
-Used Python and SQL for data processing and dashboards, integrated API data, and ran scripts and pipelines in Linux.
+- `MSN-01` **[MentorDesk AI](https://github.com/uddheshya/mentordesk-ai)** · Full-stack AI legal learning assistant with RAG, structured LLM outputs, MongoDB, Redis and Next.js  
+  <sub>TypeScript · ★ 1</sub>
+- `MSN-02` **[URL Sentinel](https://github.com/uddheshya/url-sentinel-dashboard)** · Interactive dashboard for malicious URL detection evaluation, calibration, and dataset transfer.  
+  <sub>HTML</sub>
+- `MSN-03` **[Lyftr AI](https://github.com/uddheshya/lyftr-ai)** · AI-assisted full-stack chat prototype with model-key failover, Redis caching, React, Docker and CI  
+  <sub>TypeScript</sub>
+- `MSN-04` **[TunnelShare](https://github.com/uddheshya/tunnelshare)** · AI-assisted TunnelShare reimplementation with passphrase codes, Electron security boundaries, and Cloudflare Access TCP  
+  <sub>JavaScript</sub>
+- `MSN-05` **[Collections Recovery Forensics](https://github.com/uddheshya/collections-recovery-forensics)** · Reproducible Python framework for recovery performance, data quality, attribution, and investment decisions  
+  <sub>Python</sub>
+- `MSN-06` **[SmartDialer](https://github.com/uddheshya/smartdialer)** · Safety-first predictive dialer prototype with an independent controller and idempotent event handling  
+  <sub>Python</sub>
 
-## Selected public projects
+#### Crew record
 
-| Project | Focus |
-| --- | --- |
-| [MentorDesk AI](https://github.com/uddheshya/mentordesk-ai) | Source-cited RAG, async indexing, and mentor follow-ups for legal-learning content |
-| [Lyftr AI](https://github.com/uddheshya/lyftr-ai) | Full-stack chat prototype with model-key failover, Redis caching, and Docker CI |
-| [TunnelShare](https://github.com/uddheshya/tunnelshare) | AI-assisted desktop reimplementation with passphrase-protected codes and Cloudflare Access TCP |
-| [URL Sentinel](https://github.com/uddheshya/url-sentinel-dashboard) | [Live demo](https://uddheshya.github.io/url-sentinel-dashboard/) · Malicious URL evaluation, calibration, and dataset transfer |
-| [Collections Recovery Forensics](https://github.com/uddheshya/collections-recovery-forensics) | Recovery analysis, data-quality checks, and attribution |
-| [SmartDialer](https://github.com/uddheshya/smartdialer) | Safety-first predictive dialing with independent call controls and idempotent events |
+- **Education:** M.Tech in Computer Science and Engineering, NSUT · 2027.
+- **Salesforce Developer Intern:** Salesforce · May–June 2024. Built enterprise features with Apex, Visualforce, and Lightning Web Components; automated workflows and integrated REST APIs.
+- **Data Science & BI Trainee:** CETPA Infotech · July 2025–June 2026. Worked with Python and SQL for data processing, dashboards, API data, and Linux pipelines.
+- **Certifications:** NPTEL Cloud Computing · Cisco Networking (Exploring the Network, Routing and Switching, Dynamic Routing).
 
-## Technical toolkit
+#### Engineering toolkit
 
-- **Languages:** C, C++, Java, Python, SQL
-- **Application development:** Apex, Visualforce, Lightning Web Components, Node.js, TypeScript, React, Next.js, REST APIs
-- **Data and systems:** Linux, TCP/IP, TLS, MySQL, SQLite, MongoDB, Redis
+- **Languages:** C, C++, Java, Python, SQL, TypeScript
+- **Application development:** React, Next.js, Node.js, REST APIs, Apex, Visualforce, Lightning Web Components
+- **Data and systems:** MongoDB, Redis, MySQL, SQLite, Linux, TCP/IP, TLS
 - **AI and analytics:** NLP, machine learning, retrieval/RAG, BI dashboards
 
-## Certifications
-
-- NPTEL Cloud Computing
-- Cisco Networking: Exploring the Network, Routing and Switching, Dynamic Routing
-
-## Contribution trail
+#### Contribution trail
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uddheshya/uddheshya/output/github-snake-dark.svg" />
@@ -78,6 +70,9 @@ Used Python and SQL for data processing and dashboards, integrated API data, and
   <img alt="A snake animation tracing my GitHub contribution graph" src="https://raw.githubusercontent.com/uddheshya/uddheshya/output/github-snake.svg" />
 </picture>
 
----
-
-*Always learning, building, and sharing.*
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-end-dark.svg">
+  <img alt="End of transmission. See you on the other side." src="./assets/singularity-end-light.svg" width="100%">
+</picture>
+</p>
