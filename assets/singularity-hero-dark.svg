@@ -7,7 +7,7 @@
 .sub{animation:rise 1.6s cubic-bezier(0.16, 1, 0.3, 1) 1.6s both}
 .hud{animation:fade 1.2s ease-out 2s both}
 .spin{animation-name:spin;animation-timing-function:linear;animation-iteration-count:infinite}
-.s0{animation-duration:28s}.s1{animation-duration:46s}.s2{animation-duration:76s}
+.s0{animation-duration:25s}.s1{animation-duration:42s}.s2{animation-duration:69s}
 .tw{animation:twinkle 4.5s ease-in-out infinite}
 @keyframes fade{from{opacity:0}}
 @keyframes barTop{from{transform:translateY(-56px)}}
