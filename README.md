@@ -38,10 +38,8 @@
 #### Signal cards
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=uddheshya&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;title_color=75E0C2&amp;text_color=D7E5E0&amp;icon_color=5FAEFF&amp;bg_color=0B0F13" alt="GitHub statistics for Uddheshya: commits, stars, pull requests, and issues" width="70%">
-</p>
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=uddheshya&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;title_color=75E0C2&amp;text_color=D7E5E0&amp;bg_color=0B0F13" alt="Most-used languages across Uddheshya's public GitHub repositories" width="70%">
+  <img src="https://github-stats-extended.vercel.app/api?username=uddheshya&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;title_color=75E0C2&amp;text_color=D7E5E0&amp;icon_color=5FAEFF&amp;bg_color=0B0F13" alt="GitHub statistics for Uddheshya: commits, stars, pull requests, and issues" width="49%" height="190">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=uddheshya&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;title_color=75E0C2&amp;text_color=D7E5E0&amp;bg_color=0B0F13" alt="Most-used languages across Uddheshya's public GitHub repositories" width="49%" height="190">
 </p>
 
 #### Featured builds
