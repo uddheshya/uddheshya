@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="Uddheshya Gupta: M.Tech CSE @ NSUT · Software · Data · Systems · Applied AI. A cinematic black hole with an animated accretion disk generated from 37 real GitHub contributions." src="./assets/singularity-hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.gif">
+  <img alt="Uddheshya Gupta: M.Tech CSE @ NSUT · Software · Data · Systems · Applied AI. A gently spinning black hole with an accretion disk generated from public GitHub contributions." src="./assets/singularity-hero-light.gif" width="100%">
 </picture>
 </p>
 
@@ -42,14 +42,23 @@
   <img src="https://github-stats-extended.vercel.app/api/top-langs?username=uddheshya&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;title_color=75E0C2&amp;text_color=D7E5E0&amp;bg_color=0B0F13" alt="Most-used languages across Uddheshya's public GitHub repositories" width="49%" height="190">
 </p>
 
-#### Flight log
+#### Featured builds
 
-- `MSN-01` **[MentorDesk AI](https://github.com/uddheshya/mentordesk-ai)** · Full-stack AI legal learning assistant with RAG, structured LLM outputs, MongoDB, Redis and Next.js  
-  <sub>TypeScript · ★ 1</sub>
-- `MSN-02` **[URL Sentinel](https://github.com/uddheshya/url-sentinel-dashboard)** · Interactive dashboard for malicious URL detection evaluation, calibration, and dataset transfer.  
-  <sub>HTML</sub>
-- `MSN-03` **[Lyftr AI](https://github.com/uddheshya/lyftr-ai)** · AI-assisted full-stack chat prototype with model-key failover, Redis caching, React, Docker and CI  
-  <sub>TypeScript</sub>
+<p align="center">
+  <a href="https://github.com/uddheshya/mentordesk-ai"><img src="./assets/project-mentordesk-ai.gif" alt="MentorDesk AI: RAG learning assistant with MongoDB and Redis. Open the repository." width="49%"></a>
+  <a href="https://github.com/uddheshya/url-sentinel-dashboard"><img src="./assets/project-url-sentinel-dashboard.gif" alt="URL Sentinel: malicious URL risk analysis and model evaluation. Open the repository." width="49%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/uddheshya/lyftr-ai"><img src="./assets/project-lyftr-ai.gif" alt="Lyftr AI: chat prototype with model failover and Redis caching. Open the repository." width="49%"></a>
+</p>
+
+#### MentorDesk · under the hood
+
+<p align="center"><a href="https://github.com/uddheshya/mentordesk-ai"><img src="./assets/mentordesk-architecture.gif" alt="Animated MentorDesk demo architecture: Next.js asks the Fastify TypeScript API, MongoDB supplies retrieved chunks, OpenAI returns structured output, and citations are checked. Redis and BullMQ handle background content processing." width="100%"></a></p>
+<p align="center"><sub>Content ingestion runs through Redis and BullMQ; the request path retrieves MongoDB source chunks and checks citations before returning a structured answer. Click the diagram to inspect the implementation.</sub></p>
+
+#### More builds
+
 - `MSN-04` **[TunnelShare](https://github.com/uddheshya/tunnelshare)** · AI-assisted TunnelShare reimplementation with passphrase codes, Electron security boundaries, and Cloudflare Access TCP  
   <sub>JavaScript</sub>
 - `MSN-05` **[Collections Recovery Forensics](https://github.com/uddheshya/collections-recovery-forensics)** · Reproducible Python framework for recovery performance, data quality, attribution, and investment decisions  
@@ -97,13 +106,13 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-outro-dark.svg">
-  <img alt="Animated city outro from the Breakdown template: contribution towers transition from wireframe passes to a sunset beauty shot, titled Uddheshya Gupta." src="./assets/breakdown-outro-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-outro-dark.gif">
+  <img alt="Animated city outro from the Breakdown template: contribution towers transition from wireframe passes to a sunset beauty shot, titled Uddheshya Gupta." src="./assets/breakdown-outro-light.gif" width="100%">
 </picture>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/uddheshya-gupta-7b0475266"><img src="./assets/linkedin-tower.svg" alt="LinkedIn Tower. Click to open Uddheshya Gupta's LinkedIn profile." width="49%"></a>
-  <a href="https://wa.me/918595055982"><img src="./assets/contact-tower.svg" alt="Contact Tower with phone icon and number. Click to open WhatsApp to message or call." width="49%"></a>
+  <a href="https://www.linkedin.com/in/uddheshya-gupta-7b0475266"><img src="./assets/linkedin-tower.gif" alt="LinkedIn Tower. Click to open Uddheshya Gupta's LinkedIn profile." width="49%"></a>
+  <a href="https://wa.me/918595055982"><img src="./assets/contact-tower.gif" alt="Contact Tower with phone icon and number. Click to open WhatsApp to message or call." width="49%"></a>
 </p>
 <p align="center"><sub>Animated building artwork from the <a href="https://github.com/Dr-At0mic/README-Templates/tree/main/src/templates/breakdown">Breakdown template</a>, generated from my public GitHub activity.</sub></p>
