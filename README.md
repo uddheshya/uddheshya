@@ -97,7 +97,9 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-end-dark.svg">
-  <img alt="End of transmission. See you on the other side." src="./assets/singularity-end-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-outro-dark.svg">
+  <img alt="Animated Breakdown end card with a studio lighting reference kit, a chrome sphere reflecting a sunset city, and the sign-off: Thanks for checking out my work." src="./assets/breakdown-outro-light.svg" width="100%">
 </picture>
 </p>
+
+<p align="center"><sub>Outro artwork: Breakdown template from <a href="https://github.com/Dr-At0mic/README-Templates">README Templates</a>, generated from my public GitHub activity.</sub></p>
