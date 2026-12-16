@@ -104,6 +104,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/uddheshya-gupta-7b0475266"><img src="./assets/linkedin-tower.svg" alt="LinkedIn Tower. Click to open Uddheshya Gupta's LinkedIn profile." width="49%"></a>
-  <a href="tel:+918595055982"><img src="./assets/contact-tower.svg" alt="Contact Tower with call icon and phone number. Click to call." width="49%"></a>
+  <a href="https://wa.me/918595055982"><img src="./assets/contact-tower.svg" alt="Contact Tower with phone icon and number. Click to open WhatsApp to message or call." width="49%"></a>
 </p>
 <p align="center"><sub>Animated building artwork from the <a href="https://github.com/Dr-At0mic/README-Templates/tree/main/src/templates/breakdown">Breakdown template</a>, generated from my public GitHub activity.</sub></p>
