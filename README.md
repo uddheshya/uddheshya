@@ -66,10 +66,39 @@
 
 #### Engineering toolkit
 
-- **Languages:** C, C++, Java, Python, SQL, TypeScript
-- **Application development:** React, Next.js, Node.js, REST APIs, Apex, Visualforce, Lightning Web Components
-- **Data and systems:** MongoDB, Redis, MySQL, SQLite, Linux, TCP/IP, TLS
-- **AI and analytics:** NLP, machine learning, retrieval/RAG, BI dashboards
+<p align="center"><b>Languages</b><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,cpp&amp;perline=5&amp;theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,cpp&amp;perline=5&amp;theme=light">
+  <img alt="TypeScript, JavaScript, Python, Java, and C++" src="https://skillicons.dev/icons?i=ts,js,py,java,cpp&amp;perline=5&amp;theme=dark">
+</picture>
+</p>
+
+<p align="center"><b>Frontend</b><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&amp;perline=5&amp;theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&amp;perline=5&amp;theme=light">
+  <img alt="React, Next.js, HTML, CSS, and Tailwind CSS" src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&amp;perline=5&amp;theme=dark">
+</picture>
+</p>
+
+<p align="center"><b>Backend and data</b><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,mysql&amp;perline=5&amp;theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,mysql&amp;perline=5&amp;theme=light">
+  <img alt="Node.js, Express, MongoDB, Redis, and MySQL" src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,mysql&amp;perline=5&amp;theme=dark">
+</picture>
+</p>
+
+<p align="center"><b>Cloud and engineering tools</b><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,aws,git,githubactions,linux,electron&amp;perline=6&amp;theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,aws,git,githubactions,linux,electron&amp;perline=6&amp;theme=light">
+  <img alt="Docker, AWS, Git, GitHub Actions, Linux, and Electron" src="https://skillicons.dev/icons?i=docker,aws,git,githubactions,linux,electron&amp;perline=6&amp;theme=dark">
+</picture>
+</p>
+
+<p align="center"><sub>AI and backend patterns: RAG with source citations · Structured LLM outputs · Function calling · Fastify REST APIs · Redis caching and BullMQ jobs · Docker Compose · AWS ECS deployment planning</sub></p>
 
 #### Contribution flight path
 
