@@ -98,8 +98,9 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-outro-dark.svg">
-  <img alt="Animated Breakdown end card with a studio lighting reference kit, a chrome sphere reflecting a sunset city, and the sign-off: Thanks for checking out my work." src="./assets/breakdown-outro-light.svg" width="100%">
+  <img alt="Animated city outro from the Breakdown template: contribution towers transition from wireframe passes to a sunset beauty shot, titled Uddheshya Gupta." src="./assets/breakdown-outro-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><sub>Outro artwork: Breakdown template from <a href="https://github.com/Dr-At0mic/README-Templates">README Templates</a>, generated from my public GitHub activity.</sub></p>
+<p align="center"><a href="https://www.linkedin.com/in/uddheshya-gupta-7b0475266">LinkedIn</a> · <a href="tel:+918595055982">+91 85950 55982</a></p>
+<p align="center"><sub>Building artwork from the <a href="https://github.com/Dr-At0mic/README-Templates/tree/main/src/templates/breakdown">Breakdown template</a>, generated from my public GitHub activity.</sub></p>
