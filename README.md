@@ -6,7 +6,7 @@
 </p>
 
 <p align="center"><b>Uddheshya Gupta</b> · M.Tech CSE @ NSUT · Software · Data · Systems · Applied AI</p>
-<p align="center"><a href="https://www.linkedin.com/in/uddheshya-gupta-7b0475266">LinkedIn</a> · <a href="https://uddheshya.github.io/url-sentinel-dashboard/">URL Sentinel demo</a> · <a href="https://github.com/uddheshya?tab=repositories">All repositories</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/uddheshya-gupta-7b0475266">LinkedIn</a> · <a href="https://uddheshya.github.io/url-sentinel-dashboard/">URL Sentinel demo</a> · <a href="https://kathaverse-studio-a7x3rr.v2.appdeploy.ai/">Kathaverse demo</a> · <a href="https://github.com/uddheshya?tab=repositories">All repositories</a></p>
 
 <p align="center"><img src="./assets/terminal-profile.png" alt="Terminal-style profile dashboard with Uddheshya's real GitHub avatar, an ASCII portrait generated from that photo, and resume details." width="100%"></p>
 
